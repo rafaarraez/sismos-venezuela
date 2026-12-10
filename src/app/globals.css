@@ -104,14 +104,6 @@ body {
 .leaflet-popup-content a {
   color: var(--accent-2) !important;
 }
-.leaflet-control-zoom a {
-  background: #121829 !important;
-  color: var(--fg) !important;
-  border-color: var(--border) !important;
-}
-.leaflet-bar {
-  border: none !important;
-}
 .leaflet-control-attribution {
   background: rgba(10, 14, 26, 0.7) !important;
   color: var(--muted) !important;
